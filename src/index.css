@@ -1,0 +1,54 @@
+.app {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.main-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.episode-list {
+    flex: 1;
+    min-width: 280px;
+}
+
+.episode-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.episode-list li {
+    padding: 12px;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.episode-list li:hover {
+    background-color: #f0f0f0;
+}
+
+.episode-list li.selected {
+    background-color: #d0eaff;
+    border-color: #007bff;
+    font-weight: bold;
+}
+
+.details-panel {
+    flex: 1;
+    min-width: 280px;
+    padding: 20px;
+    border: 1px sold #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.no-selection {
+    color: #666;
+    font-style: italic;
+}
+
